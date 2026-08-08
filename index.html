@@ -6,9 +6,8 @@
 <title>James Bigney — Websites That Answer First for Home Service Companies</title>
 <meta name="description" content="78% of customers hire the company that responds first. I build websites for HVAC, plumbing, electrical and roofing companies that put the lead in your hand the second it comes in.">
 <link rel="canonical" href="https://jamesbigney.com/">
-<meta name="theme-color" content="#16150F">
+<meta name="theme-color" content="#1C3D5A">
 
-<!-- Social sharing -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jamesbigney.com/">
 <meta property="og:title" content="James Bigney — Websites That Answer First for Home Service Companies">
@@ -19,20 +18,69 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "James Bigney Design",
-  "description": "Website design and lead response systems for home service companies.",
-  "url": "https://jamesbigney.com",
-  "email": "james@jamesbigney.com",
-  "telephone": "+14353069017",
-  "areaServed": "United States"
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jamesbigney.com/#business",
+      "name": "James Bigney Design",
+      "alternateName": "James Bigney Web Design & Branding",
+      "description": "Website design and lead response systems for home service companies: HVAC, plumbing, electrical and roofing. Free homepage mockup before any payment, flat-rate pricing, launch within 14 business days.",
+      "url": "https://jamesbigney.com",
+      "email": "james@jamesbigney.com",
+      "telephone": "+14353069017",
+      "founder": { "@type": "Person", "name": "James Bigney" },
+      "foundingLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressRegion": "UT", "addressCountry": "US" } },
+      "areaServed": { "@type": "Country", "name": "United States" },
+      "knowsAbout": ["web design for HVAC companies", "plumbing company websites", "roofing company websites", "electrician websites", "lead response systems", "missed call text back", "small business branding"],
+      "priceRange": "$$",
+      "slogan": "Whoever answers first wins the job."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jamesbigney.com/#website",
+      "url": "https://jamesbigney.com",
+      "name": "James Bigney — Websites That Answer First",
+      "publisher": { "@id": "https://jamesbigney.com/#business" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jamesbigney.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who builds websites for home service companies like HVAC, plumbing and roofing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "James Bigney Design builds websites specifically for home service companies across the United States: HVAC, plumbing, electrical and roofing. Every build focuses on lead response speed, with call buttons placed for mobile and form leads sent to the owner's phone instantly." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a home service company website cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pricing is flat-rate and quoted upfront before any work starts. There is no hourly billing and no surprise line items. The homepage mockup is free, so you see your new site before spending anything." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to launch?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Most sites launch within 14 business days of approval, usually sooner. Domain, hosting and email switchover are handled for you." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a lead response system?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A lead response system makes sure your business answers first. If you miss a call, the caller instantly receives a text back from your number. Form leads get an automatic reply and land on your phone immediately. 78% of customers hire the company that responds first, so response speed directly wins jobs." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to pay to see a design first?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The first step is a free mockup of your homepage built with your company name and your work in it. You keep it either way and owe nothing." }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -40,140 +88,114 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ============ LETTERHEAD ============ -->
-<header class="letterhead">
-  <div class="wrap letterhead__inner">
+<!-- ============ HEADER ============ -->
+<header class="topbar">
+  <div class="wrap topbar__inner">
     <a class="mark" href="/">
       <span class="mark__name">James Bigney</span>
-      <span class="mark__rule" aria-hidden="true"></span>
       <span class="mark__kind">Web Design &amp; Branding</span>
     </a>
-    <nav class="letterhead__nav" aria-label="Main">
+    <nav class="topbar__nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#process">How it works</a>
       <a href="#work">Work</a>
-      <a class="letterhead__cta" href="#contact">Get a free mockup</a>
+      <a href="#faq">FAQ</a>
+      <a class="topbar__cta" href="#contact">Get a free mockup</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ============ HERO / WORK ORDER ============ -->
-  <section class="ticket" aria-labelledby="headline">
-    <div class="wrap">
-      <div class="ticket__card">
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Websites for HVAC, plumbing, electrical &amp; roofing companies</p>
 
-        <div class="ticket__head">
-          <span class="field"><b>Work Order</b><i>No. 0001</i></span>
-          <span class="field"><b>Prepared for</b><i>Home service companies</i></span>
-          <span class="field"><b>Coverage</b><i>United States</i></span>
+        <h1 id="headline">Whoever answers first wins the job.</h1>
+
+        <p class="lede">
+          78% of customers hire the company that responds first. That's Harvard
+          Business Review, not me. I build home service websites that put the
+          lead in your hand the second it comes in: call button where thumbs
+          land, forms that hit your phone instantly, no "we'll get back to you"
+          black hole.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn--solid" href="#contact">Get a free mockup</a>
+          <a class="btn btn--ghost" href="tel:+14353069017">Call or text (435) 306-9017</a>
         </div>
 
-        <div class="ticket__body">
-          <p class="eyebrow">HVAC &middot; Plumbing &middot; Electrical &middot; Roofing</p>
-
-          <h1 id="headline">
-            Whoever answers first
-            <em>wins the job.</em>
-          </h1>
-
-          <p class="lede">
-            78% of customers hire the company that responds first &mdash; that's
-            Harvard Business Review, not me. I build home service websites that put
-            the lead in your hand the second it comes in: call button where thumbs
-            land, forms that hit your phone instantly, no "we'll get back to you"
-            black hole.
-          </p>
-
-          <div class="actions">
-            <a class="btn btn--solid" href="#contact">Get a free mockup</a>
-            <a class="btn btn--ghost" href="tel:+14353069017">Call or text (435) 306-9017</a>
-          </div>
-
-          <div class="stamp" aria-hidden="true">
-            <span class="stamp__top">No charge</span>
-            <span class="stamp__mid">Mockup</span>
-            <span class="stamp__bot">Before you pay</span>
-          </div>
-        </div>
-
-        <div class="perf" aria-hidden="true"></div>
-
-        <ul class="ticket__foot">
-          <li><b>78%</b> hire the first responder</li>
-          <li><b>~7 days</b> from yes to live</li>
-          <li><b>20+</b> years designing</li>
-        </ul>
-
+        <p class="hero__note">The mockup is free and yours to keep. You pay nothing to see your new site first.</p>
       </div>
+    </div>
+
+    <div class="wrap">
+      <ul class="creds" aria-label="Credentials">
+        <li><b>78%</b><span>of customers hire the first responder</span></li>
+        <li><b>14 days</b><span>or less from yes to launch</span></li>
+        <li><b>7+ years</b><span>designing for small businesses</span></li>
+        <li><b>Flat rate</b><span>quoted upfront, no hourly</span></li>
+      </ul>
     </div>
   </section>
 
-  <!-- ============ SERVICES / LINE ITEMS ============ -->
-  <section class="band band--canary" id="services">
+  <!-- ============ SERVICES ============ -->
+  <section class="band band--alt" id="services">
     <div class="wrap">
-      <h2 class="section-title"><span>01</span> What goes on the ticket</h2>
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">Everything a home service company needs to look established and get to the customer first.</p>
 
-      <div class="items" role="table" aria-label="Services">
-        <div class="items__head" role="row">
-          <span role="columnheader">Item</span>
-          <span role="columnheader">Description</span>
-          <span role="columnheader">Notes</span>
-        </div>
-
-        <div class="item" role="row">
-          <span class="item__no" role="cell">A</span>
-          <div class="item__desc" role="cell">
+      <div class="svc-list">
+        <div class="svc">
+          <div class="svc__head">
             <h3>New website build</h3>
-            <p>Everything from scratch &mdash; layout, copy polish, photos placed, service
-               pages, and lead alerts wired straight to your phone the moment someone
-               reaches out. Being first isn't luck; it's built in.</p>
+            <span class="svc__tag">Most popular</span>
           </div>
-          <span class="item__note" role="cell">Most popular</span>
+          <p>Everything from scratch: layout, copy polish, photos placed, service
+             pages, and lead alerts wired straight to your phone the moment someone
+             reaches out. Being first isn't luck; it's built in.</p>
         </div>
 
-        <div class="item" role="row">
-          <span class="item__no" role="cell">B</span>
-          <div class="item__desc" role="cell">
+        <div class="svc">
+          <div class="svc__head">
             <h3>Redesign of what you've got</h3>
-            <p>You keep the domain, the reviews, and the ranking. The site gets rebuilt
-               to load fast, read clean on a phone, and put the call button where thumbs are.</p>
+            <span class="svc__tag">No downtime</span>
           </div>
-          <span class="item__note" role="cell">No downtime</span>
+          <p>You keep the domain, the reviews, and the ranking. The site gets rebuilt
+             to load fast, read clean on a phone, and put the call button where thumbs are.</p>
         </div>
 
-        <div class="item" role="row">
-          <span class="item__no" role="cell">C</span>
-          <div class="item__desc" role="cell">
+        <div class="svc">
+          <div class="svc__head">
             <h3>Monthly care plan</h3>
-            <p>Hosting, backups, security, and unlimited small edits. New tech, new truck
-               photo, new service &mdash; you text me, it's done that day.</p>
+            <span class="svc__tag">Optional</span>
           </div>
-          <span class="item__note" role="cell">Optional</span>
+          <p>Hosting, backups, security, and unlimited small edits. New tech, new truck
+             photo, new service. You text me, it's done that day.</p>
         </div>
 
-        <div class="item" role="row">
-          <span class="item__no" role="cell">D</span>
-          <div class="item__desc" role="cell">
+        <div class="svc">
+          <div class="svc__head">
             <h3>Lead response system</h3>
-            <p>For jobs you're losing without knowing it. Miss a call on a roof? The
-               caller gets an instant text back from your number before they dial your
-               competitor. Form leads get an automatic "we're on it" reply. You just
-               see the booked job.</p>
+            <span class="svc__tag">Monthly add-on</span>
           </div>
-          <span class="item__note" role="cell">Monthly add-on</span>
+          <p>For jobs you're losing without knowing it. Miss a call on a roof? The
+             caller gets an instant text back from your number before they dial your
+             competitor. Form leads get an automatic "we're on it" reply. You just
+             see the booked job.</p>
         </div>
 
-        <div class="item" role="row">
-          <span class="item__no" role="cell">E</span>
-          <div class="item__desc" role="cell">
+        <div class="svc">
+          <div class="svc__head">
             <h3>Logo, truck wraps &amp; print</h3>
-            <p>Twenty years of this before I ever touched a website. Business cards, yard
-               signs, door hangers, shirts &mdash; all matched to the site so you look like
-               one company.</p>
+            <span class="svc__tag">Add-on</span>
           </div>
-          <span class="item__note" role="cell">Add-on</span>
+          <p>Business cards, yard signs, door hangers, shirts, truck graphics. All of it
+             matched to the site so you look like one company everywhere a customer
+             sees you.</p>
         </div>
       </div>
 
@@ -187,70 +209,75 @@
   <!-- ============ PROCESS ============ -->
   <section class="band" id="process">
     <div class="wrap">
-      <h2 class="section-title"><span>02</span> How it works</h2>
+      <h2 class="section-title">How it works</h2>
+      <p class="section-sub">Three steps, and the first one costs you nothing.</p>
 
       <ol class="steps">
         <li>
-          <span class="steps__no">Step 01</span>
+          <span class="steps__no">I</span>
           <h3>I send you a mockup</h3>
-          <p>Not a sales call &mdash; an actual design of your new homepage, built with your
+          <p>Not a sales call. An actual design of your new homepage, built with your
              company name and your work in it. Costs you nothing and you owe me nothing after.</p>
         </li>
         <li>
-          <span class="steps__no">Step 02</span>
+          <span class="steps__no">II</span>
           <h3>You tell me what to change</h3>
           <p>Different colors, different photos, add a service, kill a section. We go back
              and forth until it's right. Only then do we talk money.</p>
         </li>
         <li>
-          <span class="steps__no">Step 03</span>
-          <h3>It's live in about a week</h3>
-          <p>I handle the domain, the hosting, the email, the whole switch. You keep running
-             calls and one day the new site is just up.</p>
+          <span class="steps__no">III</span>
+          <h3>Your site goes live</h3>
+          <p>I handle the domain, the hosting, the email, the whole switch. You keep
+             running calls and your new site is up within 14 business days, usually sooner.</p>
         </li>
       </ol>
     </div>
   </section>
 
   <!-- ============ WORK ============ -->
-  <section class="band band--rose" id="work">
+  <section class="band band--alt" id="work">
     <div class="wrap">
-      <h2 class="section-title"><span>03</span> Recent work</h2>
+      <h2 class="section-title">Recent work</h2>
+      <p class="section-sub">Designs from my home services collection. Yours would look this sharp with your trucks in it.</p>
 
-      <!--
-        REPLACE these three cards with real projects.
-        Upload a screenshot to an img/ folder in the repo and swap the .card__shot div for:
-        <img class="card__shot" src="img/your-file.jpg" alt="Homepage design for [client]">
-      -->
+      <!-- Swap any card's img for a live client screenshot as they come in. -->
       <div class="cards">
         <article class="card">
-          <div class="card__shot" aria-hidden="true"><span>Add screenshot</span></div>
-          <h3>Project name</h3>
-          <p>One line on what it is and what it did &mdash; more calls, more bookings, fewer
-             "what are your hours" texts.</p>
+          <img class="card__shot" src="img/apex-roofing.jpg" alt="Apex Roofing website design: dark hero with roofer at work, free estimate and call buttons" loading="lazy">
+          <div class="card__body">
+            <h3>Apex Roofing</h3>
+            <p>Roofing design from my home services collection. Storm-ready messaging,
+               estimate and call buttons above the fold, trust badges that matter.</p>
+          </div>
         </article>
         <article class="card">
-          <div class="card__shot" aria-hidden="true"><span>Add screenshot</span></div>
-          <h3>Project name</h3>
-          <p>One line on what it is and what it did.</p>
+          <img class="card__shot" src="img/flowright-plumbing.jpg" alt="FlowRight Plumbing website design: plumber at work, book service button, review ratings bar" loading="lazy">
+          <div class="card__body">
+            <h3>FlowRight Plumbing</h3>
+            <p>Plumbing design built around booking. Reviews bar, same-day promise,
+               call and book side by side so no lead slips away.</p>
+          </div>
         </article>
         <article class="card">
-          <div class="card__shot" aria-hidden="true"><span>Add screenshot</span></div>
-          <h3>Project name</h3>
-          <p>One line on what it is and what it did.</p>
+          <img class="card__shot" src="img/summit-hvac.jpg" alt="Summit Air HVAC website design: warm hometown style with appointment booking and financing" loading="lazy">
+          <div class="card__body">
+            <h3>Summit Air HVAC</h3>
+            <p>HVAC design with a hometown feel. Financing up front, appointment
+               booking where thumbs land, comfort-first copy.</p>
+          </div>
         </article>
       </div>
-    </div>
   </section>
 
   <!-- ============ ABOUT ============ -->
   <section class="band" id="about">
     <div class="wrap about">
       <div class="about__text">
-        <h2 class="section-title"><span>04</span> Who you'd be working with</h2>
+        <h2 class="section-title">Who you'd be working with</h2>
         <p>
-          I'm James. I've been designing for a living for over twenty years &mdash; logos,
-          signage, packaging, and websites &mdash; and I work out of Utah with companies
+          I'm James. I've been designing for a living for over seven years now. Logos,
+          signage, packaging, and websites. I work out of Utah with companies
           all over the country.
         </p>
         <p>
@@ -267,14 +294,54 @@
     </div>
   </section>
 
+  <!-- ============ FAQ ============ -->
+  <section class="band band--alt" id="faq">
+    <div class="wrap">
+      <h2 class="section-title">Common questions</h2>
+      <p class="section-sub">The short answers. Text me for the long ones.</p>
+
+      <div class="faq-list">
+        <details class="faq">
+          <summary>Who builds websites for home service companies?</summary>
+          <p>That's the whole practice here: HVAC, plumbing, electrical and roofing companies
+             across the United States. Every build is aimed at response speed, because in the
+             trades, whoever answers first wins the job.</p>
+        </details>
+        <details class="faq">
+          <summary>How much does it cost?</summary>
+          <p>Flat rate, quoted upfront before anything starts. No hourly billing, no surprise
+             line items. And the mockup comes first, free, so you see the site before you
+             spend anything.</p>
+        </details>
+        <details class="faq">
+          <summary>How long until my site is live?</summary>
+          <p>Within 14 business days of approval, usually sooner. Domain, hosting and email
+             switchover are all handled for you.</p>
+        </details>
+        <details class="faq">
+          <summary>What is a lead response system?</summary>
+          <p>It makes sure your business answers first. Miss a call on a roof? The caller gets
+             an instant text back from your number. Form leads get an automatic reply and hit
+             your phone immediately. 78% of customers hire the first company to respond, so
+             speed directly wins jobs.</p>
+        </details>
+        <details class="faq">
+          <summary>Do I have to pay to see a design first?</summary>
+          <p>No. Step one is a free mockup of your homepage with your company name and your
+             work in it. You keep it either way and owe me nothing.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
-  <section class="band band--ink" id="contact">
+  <section class="band band--navy" id="contact">
     <div class="wrap contact">
       <p class="eyebrow eyebrow--light">No pressure, no contract to see it</p>
       <h2>Want to see your site<br>before you spend anything?</h2>
       <p class="contact__lede">
         Send me your company name and I'll build a mockup of your new homepage.
-        If you like it we'll talk. If you don't, keep it &mdash; no hard feelings.
+        If you like it we'll talk. If you don't, keep it. No hard feelings.
       </p>
 
       <div class="contact__links">
@@ -291,7 +358,7 @@
 <footer class="footer">
   <div class="wrap footer__inner">
     <span>&copy; <span id="year">2026</span> James Bigney &middot; Web design &amp; branding</span>
-    <span class="footer__meta">Built and maintained by hand in Utah</span>
+    <span>Built and maintained by hand in Utah</span>
   </div>
 </footer>
 
