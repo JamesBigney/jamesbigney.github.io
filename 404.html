@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — James Bigney</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .lost{ min-height:70vh; display:grid; place-items:center; text-align:center; }
+  .lost h1{ max-width:none; margin-bottom:1rem; }
+  .lost .lede{ margin-inline:auto; }
+</style>
+</head>
+<body>
+
+<header class="letterhead">
+  <div class="wrap letterhead__inner">
+    <a class="mark" href="/">
+      <span class="mark__name">James Bigney</span>
+      <span class="mark__rule" aria-hidden="true"></span>
+      <span class="mark__kind">Web Design &amp; Branding</span>
+    </a>
+  </div>
+</header>
+
+<main class="lost">
+  <div class="wrap">
+    <p class="eyebrow">Error 404</p>
+    <h1>Wrong address.</h1>
+    <p class="lede">This page isn't here &mdash; moved, renamed, or never existed.
+       The homepage still works fine.</p>
+    <p><a class="btn btn--solid" href="/">Back to the homepage</a></p>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span>&copy; <span id="year">2026</span> James Bigney</span>
+    <span class="footer__meta">jamesbigney.com</span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
