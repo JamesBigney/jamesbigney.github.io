@@ -16,12 +16,10 @@ Hosted free on GitHub Pages at the custom domain `jamesbigney.com`.
 
 ## Before it goes live — replace these
 
-1. **Phone number.** Search `435) 000-0000` in `index.html` — it appears in 2 places,
-   plus `tel:+14350000000` in each link. Put the real number in both.
-2. **Recent work.** Three placeholder cards in the `#work` section. Replace each
+1. **Recent work.** Three placeholder cards in the `#work` section. Replace each
    `<div class="card__shot">` with `<img class="card__shot" src="img/name.jpg" alt="...">`
    and update the heading and line of text.
-3. **Niche wording.** The site is aimed at home service companies. If the niche
+2. **Niche wording.** The site is aimed at home service companies. If the niche
    changes, edit: the `<title>`, the meta description, the `.eyebrow` list in the hero,
    and the "Prepared for" field in the ticket header.
 
