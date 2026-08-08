@@ -431,10 +431,11 @@ h1{
 
 @media (max-width:640px){
 
-  .topbar__inner{ padding-block:.85rem; }
-  .mark__name{ font-size:1.05rem; }
-  .mark__kind{ font-size:.58rem; }
-  .topbar__cta{ padding:.5rem .8rem; font-size:.78rem; }
+  .topbar__inner{ padding-block:.85rem; justify-content:center; }
+  .mark{ align-items:center; text-align:center; }
+  .mark__name{ font-size:1.1rem; }
+  .mark__kind{ font-size:.6rem; }
+  .topbar__cta{ display:none; }
 
   .hero{ padding-block:2.25rem 0; }
   h1{ font-size:2.1rem; line-height:1.12; }
