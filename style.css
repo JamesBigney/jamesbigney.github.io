@@ -102,6 +102,9 @@ a{ color:inherit; }
 .topbar__cta:hover{ background:var(--navy-deep); }
 @media (max-width:640px){
   .topbar__nav a:not(.topbar__cta){ display:none; }
+  .topbar__inner{ flex-wrap:nowrap; padding-block:.8rem; }
+  .mark__name{ font-size:1.1rem; }
+  .topbar__cta{ padding:.55rem .9rem; font-size:.8rem; white-space:nowrap; }
 }
 
 /* ---------- Hero ----------------------------------------------------------- */
@@ -380,3 +383,118 @@ h1{
 .faq[open] summary::after{ content:"\2013"; }
 .faq summary:hover{ color:var(--navy); }
 .faq p{ margin:0 0 1.3rem; max-width:62ch; color:var(--ink-soft); font-size:.95rem; }
+
+
+/* ---------- Mobile polish ---------------------------------------------------- */
+
+@media (max-width:640px){
+  .hero{ padding-block:2rem 0; }
+  h1{ font-size:2.15rem; }
+  .lede{ font-size:1rem; margin-bottom:1.6rem; }
+  .actions{ flex-direction:column; }
+  .btn{ width:100%; text-align:center; padding:1rem 1.2rem; }
+  .creds{ grid-template-columns:1fr 1fr; gap:1rem 1.25rem; margin-top:2rem; padding:1.25rem 0; }
+  .creds b{ font-size:1.2rem; }
+  .creds span{ font-size:.78rem; }
+  .band{ padding-block:2.5rem; }
+  .section-title{ font-size:1.5rem; }
+  .section-sub{ margin-bottom:1.5rem; }
+  .svc{ padding:1.25rem 0; }
+  .steps li{ padding:1.4rem 1.25rem; }
+  .contact h2 br{ display:none; }
+  .big-link{ font-size:1.35rem; }
+  body{ padding-bottom:64px; }
+  .footer{ margin-bottom:0; }
+}
+
+/* ---------- Sticky mobile call bar ------------------------------------------- */
+
+.callbar{ display:none; }
+@media (max-width:640px){
+  .callbar{
+    display:grid; grid-template-columns:1fr 1fr;
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    border-top:1px solid var(--navy-deep);
+  }
+  .callbar a{
+    display:flex; align-items:center; justify-content:center; gap:.4rem;
+    padding:1rem .5rem;
+    text-decoration:none;
+    font-size:.9rem; font-weight:700;
+  }
+  .callbar__call{ background:var(--navy); color:#fff; }
+  .callbar__mock{ background:var(--brass); color:#fff; }
+}
+
+
+/* ---------- Mobile pass ----------------------------------------------------- */
+
+@media (max-width:640px){
+
+  .topbar__inner{ padding-block:.85rem; }
+  .mark__name{ font-size:1.05rem; }
+  .mark__kind{ font-size:.58rem; }
+  .topbar__cta{ padding:.5rem .8rem; font-size:.78rem; }
+
+  .hero{ padding-block:2.25rem 0; }
+  h1{ font-size:2.1rem; line-height:1.12; }
+  .lede{ font-size:1rem; }
+
+  .actions{ flex-direction:column; }
+  .actions .btn{ width:100%; text-align:center; padding:1rem 1rem; }
+
+  .creds{
+    grid-template-columns:1fr 1fr;
+    gap:1.1rem 1rem;
+    padding:1.25rem 0;
+    margin-top:2rem;
+  }
+  .creds b{ font-size:1.15rem; }
+  .creds span{ font-size:.78rem; line-height:1.4; }
+
+  .band{ padding-block:2.5rem; }
+  .section-sub{ margin-bottom:1.6rem; }
+
+  .svc{ padding:1.25rem 0; }
+  .svc__head{ flex-direction:column; align-items:flex-start; gap:.45rem; margin-bottom:.55rem; }
+  .svc h3{ font-size:1.18rem; }
+
+  .steps li{ padding:1.4rem 1.2rem; }
+
+  .about{ gap:1.75rem; }
+  .sig{ font-size:1.6rem; }
+
+  .faq summary{ font-size:1rem; padding:1rem 1.75rem 1rem 0; }
+
+  .contact h2{ font-size:1.85rem; }
+  .contact h2 br{ display:none; }
+  .big-link{ font-size:1.25rem; }
+
+  .footer__inner{ flex-direction:column; gap:.25rem; }
+
+  body{ padding-bottom:calc(64px + env(safe-area-inset-bottom)); }
+  .mobilebar{ display:flex; }
+}
+
+/* sticky call bar, mobile only */
+.mobilebar{
+  display:none;
+  position:fixed;
+  left:0; right:0; bottom:0;
+  z-index:50;
+  background:#fff;
+  border-top:1px solid var(--line);
+  padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom));
+  gap:.6rem;
+}
+.mobilebar a{
+  flex:1;
+  text-decoration:none;
+  text-align:center;
+  font-size:.85rem; font-weight:700;
+  padding:.8rem .5rem;
+  border-radius:3px;
+  border:1.5px solid var(--navy);
+}
+.mobilebar__call{ background:var(--navy); color:#fff; }
+.mobilebar__mock{ color:var(--navy); background:#fff; }
