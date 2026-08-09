@@ -11,7 +11,7 @@
   --cream-deep:#F9E7CE;
   --cocoa:#221510;
   --cocoa-soft:#5C4437;
-  --mustard:#FFB627;
+  --mustard:#F4A63A;
   --mint:#8FD6C0;
   --white:#FFFDF9;
 
@@ -107,7 +107,7 @@ h1 .pop{color:var(--mustard)}
 .stat{padding:2rem 1.5rem;border-right:3px solid var(--cocoa);text-align:left}
 .stat:last-child{border-right:0}
 .stat b{display:block;font-family:var(--f-display);font-size:clamp(2.6rem,4.5vw,4rem);line-height:1;color:var(--cherry)}
-.stat span{display:block;margin-top:.35rem;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cocoa-soft)}
+.stat > span{display:block;margin-top:.35rem;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--cocoa-soft)}
 @media (max-width:820px){.stats .wrap{grid-template-columns:1fr 1fr}.stat{border-bottom:3px solid var(--cocoa)}.stat:nth-child(odd){border-right:3px solid var(--cocoa)}.stat:nth-child(even){border-right:0}.stat:nth-last-child(-n+2){border-bottom:0}}
 
 /* ---------- Bands & titles --------------------------------------------------- */
