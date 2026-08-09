@@ -1,7 +1,7 @@
 # jamesbigney.com
 
-Website design and lead response systems for home service companies —
-HVAC, plumbing, electrical, and roofing — across the United States.
+Branding, menus, cups and websites for Utah soda shops, coffee shops,
+and local food spots.
 
 Hand-coded HTML and CSS. No frameworks, no build step, nothing to slow it down.
 

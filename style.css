@@ -499,3 +499,16 @@ h1{
 }
 .mobilebar__call{ background:var(--navy); color:#fff; }
 .mobilebar__mock{ color:var(--navy); background:#fff; }
+
+/* placeholder work-card art until real screenshots land */
+.card__shot--empty{
+  aspect-ratio:16/11;
+  border-bottom:1px solid var(--line);
+  background:repeating-linear-gradient(45deg,rgba(28,61,90,.06) 0 10px,transparent 10px 20px);
+  display:grid;place-items:center;
+}
+.card__shot--empty span{
+  font-size:.72rem;font-weight:600;
+  letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-soft);
+}
