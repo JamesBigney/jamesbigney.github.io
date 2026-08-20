@@ -219,3 +219,23 @@ h1 .pop{color:var(--accent);text-shadow:var(--glow)}
   body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
   .mobilebar{display:flex}
 }
+
+/* ---------- Legal pages (terms / privacy / accessibility) ---------- */
+.legal{padding-block:clamp(3rem,7vw,5rem)}
+.legal .wrap{max-width:760px}
+.legal h1{font-size:clamp(2.4rem,1.8rem+4vw,4.2rem);margin-bottom:.6rem}
+.legal .updated{margin:0 0 3rem;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.legal h2{margin:2.8rem 0 .8rem;font-family:var(--f-display);font-weight:800;text-transform:uppercase;font-size:clamp(1.3rem,1.1rem+1vw,1.7rem);letter-spacing:.03em;color:var(--text)}
+.legal h2 em{font-style:normal;color:var(--accent)}
+.legal p,.legal li{color:var(--muted);max-width:65ch}
+.legal ul{padding-left:1.2rem;margin:0 0 1.4rem}
+.legal li{margin-bottom:.5rem}
+.legal li::marker{color:var(--accent)}
+.legal strong{color:var(--text)}
+.legal a{color:var(--accent);text-underline-offset:3px}
+.legal a:hover{color:var(--accent-deep)}
+.legal .callout{margin:2.6rem 0 0;padding:1.4rem 1.6rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px}
+.legal .callout p{margin:0}
+.footer__legal{display:flex;gap:1.25rem;flex-wrap:wrap}
+.footer__legal a{text-decoration:none;color:var(--muted);transition:color .15s ease}
+.footer__legal a:hover{color:var(--text)}
